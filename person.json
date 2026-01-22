@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Alice",
+    "age": 30,
+    "isStudent": true,
+    "id": 0
+  },
+  {
+    "name": "Pedro",
+    "age": 33,
+    "isStudent": false,
+    "id": 0
+  },
+  {
+    "name": "Josu",
+    "age": 20,
+    "isStudent": true,
+    "id": 1
+  },
+  {
+    "name": "Pepe",
+    "age": 25,
+    "isStudent": false,
+    "id": 2
+  }
+]
